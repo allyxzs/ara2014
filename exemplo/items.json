@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Robotic-assisted laparoscopy console",
+   "precision_mm": 0.4,
+   "latency_ms": 80,
+   "tremor_filter_pct": 92,
+   "human_override_pct": 100
+  },
+  {
+   "name": "Orthopedic guidance arm",
+   "precision_mm": 0.25,
+   "latency_ms": 60,
+   "tremor_filter_pct": 85,
+   "human_override_pct": 95
+  },
+  {
+   "name": "Microsurgery teleoperation",
+   "precision_mm": 0.1,
+   "latency_ms": 120,
+   "tremor_filter_pct": 97,
+   "human_override_pct": 100
+  },
+  {
+   "name": "Endoscopy navigation aid",
+   "precision_mm": 0.8,
+   "latency_ms": 95,
+   "tremor_filter_pct": 78,
+   "human_override_pct": 90
+  },
+  {
+   "name": "Surgical training simulator",
+   "precision_mm": 1.2,
+   "latency_ms": 50,
+   "tremor_filter_pct": 70,
+   "human_override_pct": 100
+  }
+ ]
+}
